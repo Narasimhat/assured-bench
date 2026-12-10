@@ -2,7 +2,7 @@
   "name": "x-automation",
   "private": true,
   "type": "module",
-  "description": "agent project: x-automation",
+  "description": "Approval-gated X automation agent for @ursnarsi",
   "scripts": {
     "check": "tsc --noEmit",
     "dev": "agent-sdk dev"
