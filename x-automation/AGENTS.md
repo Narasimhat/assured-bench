@@ -26,3 +26,8 @@ Cloud VMs skip `run` / `eval` without a Cursor credential. Prefer hosted playgro
 
 Public X writes require human approval and exact `PUBLISH <draftId>` confirm phrase.
 Do not weaken that gate. Do not advertise write MCP tools to the model.
+
+## Video posts
+
+Hosted X MCP cannot chunk-upload MP4. Use `scripts/x-chunked-video-post.mjs` with
+secret `X_ACCESS_TOKEN` — see `docs/VIDEO_UPLOAD.md`.
